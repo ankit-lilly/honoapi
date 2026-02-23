@@ -1,0 +1,30 @@
+{
+  "name": "sdrapp-infra",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "cdk": "cdk",
+    "synth": "cdk synth --profile dsoadev --region us-east-2",
+    "synth:ecs": "cdk synth SDRAppEcsStack --profile dsoadev --region us-east-2",
+    "synth:lambda": "cdk synth SDRAppLambdaStack --profile dsoadev --region us-east-2",
+    "deploy": "cdk deploy --profile dsoadev --region us-east-2",
+    "deploy:ecs": "cdk deploy SDRAppEcsStack --profile dsoadev --region us-east-2",
+    "deploy:lambda": "cdk deploy SDRAppLambdaStack --profile dsoadev --region us-east-2",
+    "destroy": "cdk destroy --profile dsoadev --region us-east-2",
+    "destroy:ecs": "cdk destroy SDRAppEcsStack --profile dsoadev --region us-east-2",
+    "destroy:lambda": "cdk destroy SDRAppLambdaStack --profile dsoadev --region us-east-2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.57",
+    "aws-cdk": "^2.1037.0",
+    "esbuild": "^0.25.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.222.0",
+    "constructs": "^10.4.2",
+    "source-map-support": "^0.5.21"
+  }
+}

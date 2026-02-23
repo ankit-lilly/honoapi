@@ -1,0 +1,12 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/sdrapp-infra.ts",
+  "context": {
+    "account": "accountid",
+    "region": "us-east-2",
+    "neptuneSecretName": "<neptune secret that can be overriden via deploy>",
+    "neptuneSecretRegion": "us-east-2",
+    "vpcId": "<vpcid-that-we-want-to-deploy-to",
+    "taskSharedSecurityGroupId": "<shared security group for neptune access>",
+    "certificateId": "<optional certicicate id for tsl on alb>"
+  }
+}
